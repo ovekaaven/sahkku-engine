@@ -9,3 +9,4 @@ export * from "./agents/human";
 export * from "./agents/random";
 export * from "./agents/search";
 export * from "./agents/types";
+export * from "./agents/worker-protocol";
